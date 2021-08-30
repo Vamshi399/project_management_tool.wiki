@@ -6,18 +6,8 @@ SEIDENBERG SCHOOL OF COMPUTER SCIENCE AND INFORMATION SYSTEMS
 
 PROJECT ADVISOR: PROF. HENRY WONG
 
-# Team 1: Avengers Assemble
-
-## Members
-
-| <img src="https://github.com/Vamshi399/project_management_tool/blob/master/client/photo/jeevan.jpg" width=250 height=300> <br/> **Sai Jeevan** <br/> st96749n@pace.edu <br/>Python/Backend Developer<br/> Product Owner| <img src="https://github.com/Vamshi399/project_management_tool/blob/master/client/photo/vamshi.jpg" width=250 height=300> <br/> Vamshi Krishna Shanagonda <br/>  vs05672n@pace.edu <br/> Full Stack Developer /Lead Developer| <img src="https://github.com/Vamshi399/project_management_tool/blob/master/client/photo/vikas.jpg" width=250 height=300> <br/> Vikas Sanhotra <br/> vs97960n@pace.edu <br/>Backend Engineer, Technical Writer| 
-| :-------------: | :-------------: | :-------------: |
-| <img src="https://github.com/Vamshi399/project_management_tool/blob/master/client/photo/akhila.jpg" width=250 height=300> <br/> **Akhila Katukuri** <br/>  **ak52692n@pace.edu** <br/>Frontend Developer /UI Designer| <img src="https://github.com/Vamshi399/project_management_tool/blob/master/client/photo/claudia.jpg" width=250 height=300> <br/> **Claudia Dsouza** <br/> **cd10759n@pace.edu** <br/>Frontend Developer/ Technical Writer <br/>Scrum Master| 
-
----
-
- # Description
-##                                     Welcome to Project Development Tool!
+# Description
+## Welcome to Project Development Tool!
 Project management tools are aids to assist an individual or team to effectively organize work and manage projects and tasks. 
 The Global Pandemic that was faced recently contributed to the need to virtually manage and collaborate with the team.
 So we thought of creating a project management tool with various features for teams of various sizes. We aimed to develop the Project Management Tool, which helps an individual, team, or organization effectively organize work, projects, and tasks. This tool will have advanced features to track projects to see how each project is interacting with each other. This is a working prototype of a management tool consisting of various features for collaboration, sharing and management of various tasks.
